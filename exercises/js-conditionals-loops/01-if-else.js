@@ -11,8 +11,24 @@
 // Use an if / else if / else chain. Do not worry about scores outside 0..100.
 
 function letterGrade(score) {
-  // TODO: replace this with your implementation
+  if (score >= 90) {
+    return "A";
+  } else if (score >= 80) {
+    return "B";
+  } else if (score >= 70) {
+    return "C";
+  } else if (score >= 60) {
+    return "D";
+  } else {
+    return "F";
+  }
 }
+
+console.log(letterGrade(49));
+console.log(letterGrade(69));
+console.log(letterGrade(79));
+console.log(letterGrade(89));
+console.log(letterGrade(99));
 
 // --- Tests (do not edit) ---
 import { strictEqual } from "node:assert";
