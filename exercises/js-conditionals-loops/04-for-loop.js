@@ -7,7 +7,11 @@
 // Use a classic for loop: for (let i = 1; i <= n; i++) { ... }
 
 function sumTo(n) {
-  // TODO: replace this with your implementation
+  let sum = 0;
+  for (let i = 1; i <= n; i++) sum += i;
+  {
+    return sum;
+  }
 }
 
 // --- Tests (do not edit) ---
